@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kitepost Archipelago — Mail Run</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="720" aria-label="Kitepost Archipelago flight game canvas"></canvas>
+  <div id="touch" aria-hidden="true">
+    <div class="pad left">
+      <button data-k="rollL">◀</button><button data-k="pitchU">▲</button>
+      <button data-k="pitchD">▼</button><button data-k="rollR">▶</button>
+    </div>
+    <div class="pad right">
+      <button data-k="thrUp">THR +</button><button data-k="thrDn">THR −</button>
+      <button data-k="action">DROP</button>
+    </div>
+  </div>
+  <p id="fallback">Kitepost Archipelago needs JavaScript and a canvas. Keys: W/S throttle, arrows pitch &amp; roll, A/D rudder, Space drop, C cockpit, P pause, H help.</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
